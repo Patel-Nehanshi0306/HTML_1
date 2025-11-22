@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Student Inline CSS Example</title>
+  </head>
+  <body>
+
+    <h2 style="color: darkblue; text-align: center;">વિદ્યાર્થીનું કાર્ડ</h2>
+
+    <div style="border: 2px solid black; padding: 15px; width: 300px; margin: auto; background-color: #f2f2f2;">
+      <p style="font-size: 18px; color: green;"><strong>નામ:</strong> નેહાંશી પટેલ</p>
+      <p style="font-size: 18px; color: blue;"><strong>શાખા:</strong> કોમ્પ્યુટર ઈજિનિયરિંગ</p>
+      <p style="font-size: 18px; color: brown;"><strong>સેમેસ્ટર:</strong> 5મું</p>
+    </div>
+
+  </body>
+</html>

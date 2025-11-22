@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Table Data</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    th, td {
+        padding: 12px 15px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+    }
+    th {
+        background-color: #f4f4f4;
+    }
+    .user-info {
+        display: flex;
+        align-items: center;
+    }
+    .user-info img {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        margin-right: 10px;
+    }
+    .status {
+        padding: 5px 10px;
+        border-radius: 5px;
+        color: #fff;
+        font-size: 0.85em;
+    }
+    .completed {
+        background-color: #28a745;
+    }
+    .cancelled {
+        background-color: #dc3545;
+    }
+    .pending {
+        background-color: #ffc107;
+        color: #000;
+    }
+    .action-btn {
+        border: none;
+        cursor: pointer;
+        padding: 6px;
+        border-radius: 5px;
+        margin-right: 5px;
+    }
+    .delete {
+        background-color: #f8d7da;
+        color: #dc3545;
+    }
+    .edit {
+        background-color: #d1ecf1;
+        color: #0c5460;
+    }
+</style>
+</head>
+<body>
+
+<h2>Table Data</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Users</th>
+            <th>Date</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td class="user-info"><img src="https://via.placeholder.com/40" alt=""> Michael Holz</td>
+            <td>Jun 15, 2020</td>
+            <td><span class="status completed">Completed</span></td>
+            <td>
+                <button class="action-btn delete">🗑</button>
+                <button class="action-btn edit">✏</button>
+            </td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td class="user-info"><img src="https://via.placeholder.com/40" alt=""> Paula Wilson</td>
+            <td>Jun 21, 2020</td>
+            <td><span class="status cancelled">Cancelled</span></td>
+            <td>
+                <button class="action-btn delete">🗑</button>
+                <button class="action-btn edit">✏</button>
+            </td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td class="user-info"><img src="https://via.placeholder.com/40" alt=""> Antonio Moreno</td>
+            <td>Jun 4, 2020</td>
+            <td><span class="status pending">Pending</span></td>
+            <td>
+                <button class="action-btn delete">🗑</button>
+                <button class="action-btn edit">✏</button>
+            </td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td class="user-info"><img src="https://via.placeholder.com/40" alt=""> Mary Saveley</td>
+            <td>Jun 16, 2020</td>
+            <td><span class="status completed">Completed</span></td>
+            <td>
+                <button class="action-btn delete">🗑</button>
+                <button class="action-btn edit">✏</button>
+            </td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td class="user-info"><img src="https://via.placeholder.com/40" alt=""> Martin Sommer</td>
+            <td>Aug 4, 2020</td>
+            <td><span class="status completed">Completed</span></td>
+            <td>
+                <button class="action-btn delete">🗑</button>
+                <button class="action-btn edit">✏</button>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+</body>
+</html>
+
